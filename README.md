@@ -17,7 +17,7 @@ What I build and maintain in my personal capacity:
 - [fedora-vm-builder](https://github.com/nogunix/fedora-vm-builder) — an Ansible + OpenTofu builder for disposable Fedora VMs with kdump and kernel debuginfo pre-configured
 - [sno-auto-builder](https://github.com/nogunix/sno-auto-builder) — automated OpenShift Single Node (SNO) deployment on Fedora / CentOS Stream / Ubuntu + libvirt using Ansible and OpenTofu
 - [oc-help-ja](https://github.com/nogunix/oc-help-ja) — unofficial Japanese translation of all `oc` (OpenShift CLI) `--help` outputs, auto-updated weekly via GitHub Actions
-- [ocp-source-collector](https://github.com/nogunix/ocp-source-collector) — collects the upstream source of every component in an OpenShift release payload into a single mountable archive you can read offline
+- [ocp-source-collector](https://github.com/nogunix/ocp-source-collector) — builds an offline source corpus for an OpenShift release: payload component sources, node-OS SRPMs, operator catalogs and their operands, and the Go/Rust/Node/Python dependencies underneath, packaged as one mountable squashfs you can grep, browse in OpenGrok, or query over MCP
 - [janus](https://github.com/nogunix/janus) — a Claude Code plugin that runs an OpenShift / RHEL / CNV research and investigation pipeline
 
 ## About the name
