@@ -1,6 +1,8 @@
 # Hi, I'm Nogunix
 
-Linux engineer working across the whole stack — from the kernel up to the platforms built on it.
+I'm Masaharu Noguchi, an Associate Consultant at [Red Hat](https://www.redhat.com/) based in Tokyo, Japan.
+
+I work across the whole Linux stack — from the kernel up to the platforms built on it.
 
 ## What I work on
 
@@ -18,7 +20,9 @@ What I build and maintain in my personal capacity:
 - [sno-auto-builder](https://github.com/nogunix/sno-auto-builder) — automated OpenShift Single Node (SNO) deployment on Fedora / CentOS Stream / Ubuntu + libvirt using Ansible and OpenTofu
 - [oc-help-ja](https://github.com/nogunix/oc-help-ja) — unofficial Japanese translation of all `oc` (OpenShift CLI) `--help` outputs, auto-updated weekly via GitHub Actions
 - [ocp-source-collector](https://github.com/nogunix/ocp-source-collector) — builds an offline source corpus for an OpenShift release: payload component sources, node-OS SRPMs, operator catalogs and their operands, and the Go/Rust/Node/Python dependencies underneath, packaged as one mountable squashfs you can grep, browse in OpenGrok, or query over MCP
-- [janus](https://github.com/nogunix/janus) — a Claude Code plugin that runs an OpenShift / RHEL / CNV research and investigation pipeline
+- [janus](https://github.com/nogunix/janus) — a Claude Code & Antigravity plugin that runs an OpenShift / RHEL / CNV research and investigation pipeline
+
+Check out [all my repositories](https://github.com/nogunix?tab=repositories) for more.
 
 ## About the name
 
