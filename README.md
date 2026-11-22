@@ -1,6 +1,6 @@
 # Hi, I'm Nogunix
 
-I'm Masaharu Noguchi, an Associate Consultant at [Red Hat](https://www.redhat.com/) based in Tokyo, Japan.
+I'm Masaharu Noguchi, an Associate Consultant at Red Hat based in Tokyo, Japan.
 
 I work across the whole Linux stack — from the kernel up to the platforms built on it.
 
